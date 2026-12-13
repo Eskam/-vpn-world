@@ -5,214 +5,132 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>VPN WORLD</title>
-
 <style>
-* { box-sizing: border-box; }
-
-body {
-  margin: 0;
-  background: #070d1b;
-  color: white;
-  font-family: Arial, sans-serif;
+*{box-sizing:border-box}
+body{
+ margin:0;background:#070b16;color:white;
+ font-family:Arial,sans-serif;
 }
-
-header {
-  background: #101a30;
-  padding: 22px;
-  text-align: center;
-  border-bottom: 1px solid #18375b;
+header{
+ padding:25px;text-align:center;
+ background:#101c32;
+ border-bottom:1px solid #164e79;
 }
-
-.logo {
-  color: #38bdf8;
-  font-size: 29px;
-  font-weight: bold;
+.logo{font-size:30px;font-weight:bold;color:#38bdf8}
+nav{
+ display:flex;justify-content:center;
+ flex-wrap:wrap;gap:18px;padding:17px;
+ background:#0d1729;
 }
-
-nav {
-  display: flex;
-  justify-content: center;
-  flex-wrap: wrap;
-  gap: 18px;
-  padding: 16px;
-  background: #0c1527;
+nav a{color:white;text-decoration:none}
+.hero{
+ text-align:center;padding:55px 15px;
+ background:linear-gradient(140deg,#102c50,#070b16);
 }
-
-nav a {
-  color: white;
-  text-decoration: none;
-  font-size: 14px;
+.hero h1{color:#38bdf8;font-size:34px}
+section{padding:25px 15px;text-align:center}
+.container{max-width:650px;margin:auto}
+.card{
+ background:#111f35;padding:22px;
+ margin:18px auto;border-radius:15px;
+ border:1px solid #23466c;
 }
-
-.hero {
-  text-align: center;
-  padding: 65px 18px;
-  background: linear-gradient(140deg,#102a50,#071020);
+p{color:#b6c8df;line-height:1.6}
+.btn{
+ display:inline-block;padding:12px 20px;
+ background:#0284c7;color:white;
+ text-decoration:none;border-radius:9px;
+ margin:7px;
 }
-
-.hero h1 {
-  font-size: 38px;
-  color: #38bdf8;
+.code{
+ background:#080d18;color:#7dd3fc;
+ padding:13px;border-radius:8px;
+ overflow-wrap:anywhere;
 }
-
-.hero p { color: #b6c8df; }
-
-section {
-  padding: 30px 18px;
-  text-align: center;
-}
-
-h2 { color: #38bdf8; }
-
-.container {
-  max-width: 850px;
-  margin: auto;
-}
-
-.card {
-  background: #111f36;
-  border: 1px solid #1e4165;
-  border-radius: 15px;
-  padding: 23px;
-  margin: 15px auto;
-  max-width: 600px;
-  transition: .2s;
-}
-
-.card:hover {
-  border-color: #38bdf8;
-  transform: translateY(-3px);
-}
-
-p { color: #b6c8df; line-height: 1.6; }
-
-.btn {
-  display: inline-block;
-  background: #0284c7;
-  color: white;
-  padding: 12px 22px;
-  border-radius: 9px;
-  text-decoration: none;
-  margin-top: 10px;
-}
-
-.btn:hover { background: #0369a1; }
-
-footer {
-  text-align: center;
-  padding: 25px;
-  background: #101a30;
-  color: #8296b4;
+footer{
+ padding:25px;text-align:center;
+ background:#101c32;color:#9caec6;
 }
 </style>
 </head>
-
 <body>
 
 <header>
-  <div class="logo">🌐 VPN WORLD</div>
-  <p>Your VPN information center</p>
+<div class="logo">🌐 VPN WORLD</div>
+<p>Free VPN Information & Configurations</p>
 </header>
 
 <nav>
-  <a href="#home">Home</a>
-  <a href="#apps">VPN Apps</a>
-  <a href="#codes">VPN Info</a>
-  <a href="#admin">Admin</a>
+<a href="#home">Home</a>
+<a href="#configs">VLESS</a>
+<a href="#download">Download</a>
+<a href="#admin">Admin</a>
 </nav>
 
 <div class="hero" id="home">
-  <h1>WELCOME TO VPN WORLD</h1>
-  <p>Discover VPN applications and learn about online privacy.</p>
-  <a class="btn" href="#apps">Explore VPNs</a>
+<h1>WELCOME TO VPN WORLD</h1>
+<p>VPN configurations and applications</p>
+<a class="btn" href="#configs">View Configurations</a>
 </div>
 
-<section id="apps">
-  <div class="container">
-    <h2>📱 VPN APPLICATIONS</h2>
+<section id="configs">
+<div class="container">
+<h2>🔐 VLESS CONFIGURATIONS</h2>
 
-    <div class="card">
-      <h3>Proton VPN</h3>
-      <p>Privacy-focused VPN service.</p>
-      <a class="btn"
-      href="https://protonvpn.com/"
-      target="_blank" rel="noopener">
-      Official Website
-      </a>
-    </div>
+<div class="card">
+<h3>VLESS Configuration</h3>
+<p>Authorized configuration information</p>
+<div class="code">
+No public configuration added yet.
+</div>
+<p>Only add configurations you own
+or have permission to share.</p>
+</div>
 
-    <div class="card">
-      <h3>WireGuard</h3>
-      <p>Modern VPN protocol and official applications.</p>
-      <a class="btn"
-      href="https://www.wireguard.com/install/"
-      target="_blank" rel="noopener">
-      Download
-      </a>
-    </div>
-
-    <div class="card">
-      <h3>Cloudflare WARP</h3>
-      <p>Explore Cloudflare's connection application.</p>
-      <a class="btn"
-      href="https://one.one.one.one/"
-      target="_blank" rel="noopener">
-      Official Website
-      </a>
-    </div>
-  </div>
+<div class="card">
+<h3>How to use VLESS</h3>
+<p>Use a trusted compatible VPN client.
+Import an authorized configuration
+from its source.</p>
+</div>
+</div>
 </section>
 
-<section id="codes">
-  <div class="container">
-    <h2>🔐 VPN CONFIGURATION INFO</h2>
+<section id="download">
+<div class="container">
+<h2>📲 VPN DOWNLOAD</h2>
 
-    <div class="card">
-      <h3>What is VPN?</h3>
-      <p>
-      VPN creates an encrypted connection
-      between your device and a VPN server.
-      </p>
-    </div>
-
-    <div class="card">
-      <h3>Configuration Guide</h3>
-      <p>
-      Use official VPN applications and
-      configuration files from trusted providers.
-      Never share private keys or passwords.
-      </p>
-    </div>
-
-    <div class="card">
-      <h3>VPN Security</h3>
-      <p>
-      Keep your applications updated.
-      Protect your account credentials.
-      </p>
-    </div>
-  </div>
+<div class="card">
+<h3>OpenVPN</h3>
+<p>Official Android application</p>
+<a class="btn"
+href="https://play.google.com/store/apps/details?id=net.openvpn.openvpn"
+target="_blank" rel="noopener">
+Download OpenVPN
+</a>
+</div>
+</div>
 </section>
 
 <section id="admin">
-  <div class="container">
-    <h2>👑 ADMIN PANEL</h2>
-    <div class="card">
-      <h3>Administrator Area</h3>
-      <p>
-      The secure administrator system
-      has not been configured yet.
-      A protected backend and authentication
-      system are required.
-      </p>
-      <p>VPN WORLD Management</p>
-    </div>
-  </div>
+<div class="container">
+<h2>👑 ADMIN PANEL</h2>
+<div class="card">
+<h3>VPN WORLD Administrator</h3>
+<p>For configurations and website questions:</p>
+<a class="btn"
+href="https://t.me/TG_Kage"
+target="_blank" rel="noopener">
+Contact Admin on Telegram
+</a>
+<p>Telegram: @TG_Kage</p>
+</div>
+</div>
 </section>
 
 <footer>
-  <p>© 2026 VPN WORLD</p>
-  <p>Learn. Explore. Stay Safe.</p>
+<p>VPN WORLD © 2026</p>
+<p>Stay Safe Online 🌐</p>
 </footer>
 
 </body>
